@@ -1,36 +1,32 @@
-# ê¢Å¡Â¡ Claude Skills na PrêÂ¡tica
+[![arckhe-claude-skills — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-skills/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# ⚡ Claude Skills na Prática
 
+Curso completo e prático sobre **construir Agent Skills do Claude Code** — do
+`SKILL.md` à arquitetura multi-agente. Site estático, publicado no GitHub Pages.
 
-Curso completo e prêÂ¡tico sobre **construir Agent Skills do Claude Code** ê¢â¬â do
-`SKILL.md` êÂ  arquitetura multi-agente. Site estêÂ¡tico, publicado no GitHub Pages.
-
-ê°Å¸ââ **Curso ao vivo:** https://linnoff88-dev.github.io/
-ê°Å¸ââ **Portal:** [ARCKHê AI](https://ARCKHê AI)
+🔗 **Curso ao vivo:** https://linnoff88-dev.github.io/arckhe-claude-skills/
+🔗 **Portal:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-skills)
 
 ## Trilhas
 
-| # | Trilha | MêÂ³dulos |
+| # | Trilha | Módulos |
 |---|--------|---------|
-| 1 | ê°Å¸Â§Â¬ Fundamentos de Agent Skills | Anatomia êÂ· Progressive disclosure êÂ· Descriptions que disparam êÂ· Regras 2026 |
-| 2 | ê°Å¸Å¡â¬ Construindo Sua Primeira Skill | Dissecando um gerador de itinerêÂ¡rios êÂ· Setup flow ê¢â â HTML |
-| 3 | ê°Å¸Å½Â¨ Skills de Frontend & GeraêÂ§êÂ£o | Vibe Coding êÂ· Funnel Builder |
-| 4 | ê¢Å¡â¢ê¯Â¸Â Skills de AutomaêÂ§êÂ£o & Dados | n8n Reviewer êÂ· Local Leads êÂ· Lead Scoring (Apify) |
-| 5 | ê°Å¸âÂ¼ Skills de Consultoria AI | Onboarding + Audit êÂ· SEO/AEO Auditor êÂ· RAG Architect |
-| 6 | ê°Å¸Â§Â  Arquitetura AvanêÂ§ada de Skills | Improvised Intelligence êÂ· Taproot êÂ· Multi-Agent Memory |
+| 1 | 🧬 Fundamentos de Agent Skills | Anatomia · Progressive disclosure · Descriptions que disparam · Regras 2026 |
+| 2 | 🚀 Construindo Sua Primeira Skill | Dissecando um gerador de itinerários · Setup flow → HTML |
+| 3 | 🎨 Skills de Frontend & Geração | Vibe Coding · Funnel Builder |
+| 4 | ⚙️ Skills de Automação & Dados | n8n Reviewer · Local Leads · Lead Scoring (Apify) |
+| 5 | 💼 Skills de Consultoria AI | Onboarding + Audit · SEO/AEO Auditor · RAG Architect |
+| 6 | 🧠 Arquitetura Avançada de Skills | Improvised Intelligence · Taproot · Multi-Agent Memory |
 
-**17 mêÂ³dulos êÂ· 102 têÂ³picos êÂ· 12 skills reais para download.**
+**17 módulos · 102 tópicos · 12 skills reais para download.**
 
 ## Estrutura
 
 ```
 index.html              # Landing
-skills.html             # Central de Skills (download + instalaêÂ§êÂ£o)
-curso/trilhaN/          # Index da trilha + mêÂ³dulos (modulo-N-M.html)
+skills.html             # Central de Skills (download + instalação)
+curso/trilhaN/          # Index da trilha + módulos (modulo-N-M.html)
 skills/                 # Arquivos das skills (.skill / .md / .py)
 ```
 
@@ -44,11 +40,4 @@ python3 -m http.server 8080   # depois abra http://localhost:8080
 
 ---
 
-ConteêÂºdo educacional êÂ· 2026 êÂ· ARCKHê AI
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Conteúdo educacional · 2026 · ARCKHÉ AI
