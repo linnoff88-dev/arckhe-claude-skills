@@ -588,11 +588,11 @@ export BRAIN_AGENT_NAME="my-agent"
 ./adapters/bash/brain.sh stats
 ```
 
-See [`adapters/bash/SKILL.md`](adapters/bash/SKILL.md) for the full reference.
+See [`https://linnoff88-dev.github.io/arckhe-claude-skills/`](https://linnoff88-dev.github.io/arckhe-claude-skills/) for the full reference.
 
 ### n8n Workflow
 
-Import [`adapters/n8n/shared-brain-logger.json`](adapters/n8n/shared-brain-logger.json) into n8n. It provides:
+Import [`https://linnoff88-dev.github.io/arckhe-claude-skills/`](https://linnoff88-dev.github.io/arckhe-claude-skills/) into n8n. It provides:
 
 - **Error Trigger** — automatically logs failed workflow executions
 - **Success Trigger** — call from other workflows via the Execute Workflow node to log completions
@@ -819,7 +819,7 @@ multi-agent-memory/
 
 ## Contributing
 
-Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
+Contributions are welcome! Please see [https://linnoff88-dev.github.io/arckhe-claude-skills/](https://linnoff88-dev.github.io/arckhe-claude-skills/) for guidelines.
 
 ## See Also
 
@@ -827,7 +827,7 @@ Contributions are welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for gui
 
 ## License
 
-MIT License. See [LICENSE](LICENSE) for details.
+MIT License. See [https://linnoff88-dev.github.io/arckhe-claude-skills/](https://linnoff88-dev.github.io/arckhe-claude-skills/) for details.
 
 ---
 
