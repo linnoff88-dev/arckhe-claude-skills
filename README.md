@@ -6,7 +6,7 @@ Curso completo e prático sobre **construir Agent Skills do Claude Code** — do
 `SKILL.md` à arquitetura multi-agente. Site estático, publicado no GitHub Pages.
 
 🔗 **Curso ao vivo:** https://linnoff88-dev.github.io/arckhe-claude-skills/
-🔗 **Portal:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-skills)
+🔗 **Portal:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-claude-skills/)
 
 ## Trilhas
 
